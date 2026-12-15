@@ -1,0 +1,3 @@
+# test model samples are byte-exact files: never convert their line endings
+tests/samples/** -text
+tests/samples_generic/** -text

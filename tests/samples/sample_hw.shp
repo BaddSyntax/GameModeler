@@ -1,0 +1,5 @@
+; synthetic tweak file
+GUN 0
+Type GUN_Fixed
+BulletType KineticBullet
+DockPoint Fighter1,Fighter,0

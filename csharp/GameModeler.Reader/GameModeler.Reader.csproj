@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- netstandard2.1: .NET Core 3+/.NET 5+, Unity 2021+, Godot C#, MonoGame (no dependencies).
+         netstandard2.0: .NET Framework 4.6.1+ (needs Microsoft's System.Numerics.Vectors package). -->
+    <TargetFrameworks>netstandard2.1;netstandard2.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <RootNamespace>GameModeler</RootNamespace>
+    <Version>0.1.0</Version>
+    <Description>Reads GameModeler .glb files: hardpoints, parts, turrets, LODs, animations and weapon/effect/sound definitions.</Description>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
+    <PackageReference Include="System.Numerics.Vectors" Version="4.5.0" />
+  </ItemGroup>
+</Project>
